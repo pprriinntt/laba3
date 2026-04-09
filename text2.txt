@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 ttttrtrtrtrt10000000000
+=======
+qwertyuiop[
+t
+>>>>>>> testing
